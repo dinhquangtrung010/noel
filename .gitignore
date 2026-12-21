@@ -1,0 +1,12 @@
+node_modules/
+.playwright-cli/
+output/
+Noel.html
+assets/aurora.png
+pack.cjs
+package.json
+package-lock.json
+HUONG_DAN.md
+.DS_Store
+Thumbs.db
+*.log
